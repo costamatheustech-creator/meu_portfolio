@@ -771,7 +771,7 @@ footer{
 .home-page #servicos::before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:var(--sage-50)}
 .home-page #servicos .eyebrow,.home-page #servicos .service-index,.home-page #servicos .service-label{color:var(--sage-600)}
 .home-page .service-list{border-top:1px solid var(--border-strong)}
-.home-page .service-row{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(130px,.33fr);align-items:start;gap:var(--space-5);padding:var(--space-5) 0;border-bottom:1px solid var(--border-strong)}
+.home-page .service-row{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:start;gap:var(--space-5);padding:var(--space-5) 0;border-bottom:1px solid var(--border-strong)}
 .home-page .service-index{padding-top:var(--space-2);font-size:var(--f-caption-font-size);letter-spacing:.12em}
 .home-page .service-row h3{font-size:var(--f-heading-01-font-size);color:var(--fg)}
 .home-page .service-row p{max-width:64ch;margin-top:var(--space-2);font-size:var(--f-body-01-font-size);color:var(--fg-muted)}
