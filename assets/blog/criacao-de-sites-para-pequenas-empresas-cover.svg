@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152" role="img" aria-labelledby="title desc">
+<title id="title">Pequena empresa com site claro no celular</title>
+<desc id="desc">Dono de pequena empresa atrás do balcão segurando um celular com página clara e botão verde visível, ao lado de cartões de serviços.</desc>
+<rect width="2048" height="1152" fill="#F5F8F4"/>
+<rect x="0" y="0" width="1180" height="900" fill="#C7DFCD"/>
+<circle cx="980" cy="220" r="300" fill="#E0EDE4"/>
+<rect x="1320" y="90" width="520" height="700" rx="36" fill="#FFFFFF" opacity="0.72"/>
+<rect x="1380" y="150" width="400" height="580" rx="24" fill="#E0EDE4"/>
+<rect x="0" y="900" width="2048" height="252" fill="#E8DCC8"/>
+<rect x="0" y="900" width="2048" height="28" fill="#D8C7A8"/>
+<!-- person -->
+<circle cx="560" cy="330" r="130" fill="#C98F6B"/>
+<path d="M430 300c10-120 90-190 170-175 95 18 130 95 115 190-35-70-75-95-140-92-65 3-110 30-145 77z" fill="#3B2A20"/>
+<circle cx="515" cy="340" r="42" fill="none" stroke="#0C231E" stroke-width="10"/>
+<circle cx="625" cy="340" r="42" fill="none" stroke="#0C231E" stroke-width="10"/>
+<path d="M557 340h26" stroke="#0C231E" stroke-width="10" stroke-linecap="round"/>
+<path d="M520 430q50 35 105 0" fill="none" stroke="#7A4A32" stroke-width="10" stroke-linecap="round"/>
+<path d="M330 900V650c0-120 95-190 230-190s230 70 230 190v250z" fill="#0C231E"/>
+<path d="M450 520h220l45 380H405z" fill="#2B5748"/>
+<rect x="405" y="760" width="310" height="18" fill="#1E4034"/>
+<!-- phone -->
+<g transform="rotate(-4 820 700)">
+<rect x="700" y="470" width="240" height="470" rx="38" fill="#0C231E"/>
+<rect x="718" y="492" width="204" height="426" rx="28" fill="#FFFFFF"/>
+<rect x="742" y="530" width="90" height="16" rx="8" fill="#2B5748"/>
+<rect x="742" y="575" width="156" height="54" rx="14" fill="#E0EDE4"/>
+<rect x="742" y="650" width="156" height="120" rx="18" fill="#C7DFCD"/>
+<path d="M742 735c45-55 80-20 110-45 20-17 32-8 46 8v72H742z" fill="#2B5748" opacity="0.55"/>
+<rect x="742" y="800" width="156" height="58" rx="29" fill="#2B5748"/>
+</g>
+<circle cx="690" cy="760" r="48" fill="#C98F6B"/>
+<circle cx="950" cy="800" r="44" fill="#C98F6B"/>
+<!-- service cards -->
+<g font-family="Sora, Arial, sans-serif">
+<rect x="1080" y="700" width="250" height="250" rx="34" fill="#FFFFFF"/>
+<circle cx="1205" cy="810" r="62" fill="none" stroke="#2B5748" stroke-width="9"/>
+<path d="M1170 775l70 70M1240 775l-70 70" stroke="#2B5748" stroke-width="9" stroke-linecap="round"/>
+<rect x="1380" y="700" width="250" height="250" rx="34" fill="#FFFFFF"/>
+<path d="M1505 745l18 48 48 18-48 18-18 48-18-48-48-18 48-18z" fill="none" stroke="#2B5748" stroke-width="9" stroke-linejoin="round"/>
+<rect x="1680" y="700" width="250" height="250" rx="34" fill="#FFFFFF"/>
+<rect x="1745" y="760" width="120" height="115" rx="16" fill="none" stroke="#2B5748" stroke-width="9"/>
+<path d="M1745 800h120M1780 835l22 22 38-42" fill="none" stroke="#2B5748" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- plant -->
+<path d="M150 900c0-90 20-160 70-220M150 900c-35-70-80-110-140-130M150 900c45-55 100-85 165-90" fill="none" stroke="#2B5748" stroke-width="12" stroke-linecap="round"/>
+<path d="M85 900h150l-22 130H107z" fill="#FFFFFF"/>
+</svg>
