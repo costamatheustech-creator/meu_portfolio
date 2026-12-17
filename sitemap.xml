@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.costamatheustech.com/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -123,6 +123,11 @@
   <url>
     <loc>https://www.costamatheustech.com/blog/site-recebe-visita-sem-whatsapp/</loc>
     <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.costamatheustech.com/blog/site-pequenas-empresas-instagram-whatsapp/</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
