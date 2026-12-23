@@ -5,6 +5,136 @@
       "source": "/projeto-muricy-rents.html",
       "destination": "/",
       "statusCode": 307
+    },
+    {
+      "source": "/blog/explicar-servico-no-site",
+      "destination": "/blog/site-claro-clientes-qualificados/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/explicar-servico-no-site/",
+      "destination": "/blog/site-claro-clientes-qualificados/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/primeira-consulta-psicologo-site",
+      "destination": "/blog/site-para-psicologo/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/primeira-consulta-psicologo-site/",
+      "destination": "/blog/site-para-psicologo/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/divulgacao-etica-psicologo-site",
+      "destination": "/blog/site-para-psicologo/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/divulgacao-etica-psicologo-site/",
+      "destination": "/blog/site-para-psicologo/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/atendimento-psicologico-online-site",
+      "destination": "/blog/site-para-psicologo/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/atendimento-psicologico-online-site/",
+      "destination": "/blog/site-para-psicologo/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/copy-landing-page-com-ia",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/copy-landing-page-com-ia/",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/escolher-base-html-landing-page",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/escolher-base-html-landing-page/",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/como-escolher-cta-landing-page",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/como-escolher-cta-landing-page/",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/landing-page-criada-com-ia-revisao",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/landing-page-criada-com-ia-revisao/",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/preparar-briefing-criacao-site",
+      "destination": "/blog/como-escolher-profissional-criar-site/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/preparar-briefing-criacao-site/",
+      "destination": "/blog/como-escolher-profissional-criar-site/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/landing-page-com-ia",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/landing-page-com-ia/",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/site-claro-ou-so-bonito",
+      "destination": "/blog/site-claro-clientes-qualificados/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/site-claro-ou-so-bonito/",
+      "destination": "/blog/site-claro-clientes-qualificados/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/como-explicar-seu-servico-em-10-segundos",
+      "destination": "/blog/site-claro-clientes-qualificados/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/como-explicar-seu-servico-em-10-segundos/",
+      "destination": "/blog/site-claro-clientes-qualificados/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/landing-page-nao-comeca-do-zero",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/landing-page-nao-comeca-do-zero/",
+      "destination": "/blog/como-criar-landing-pages-com-ia/",
+      "statusCode": 308
     }
   ],
   "headers": [
