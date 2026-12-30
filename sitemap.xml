@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.costamatheustech.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -12,11 +12,6 @@
   </url>
   <url>
     <loc>https://www.costamatheustech.com/blog/criacao-de-sites-para-pequenas-empresas/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.costamatheustech.com/blog/quanto-custa-criar-site-profissional/</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.9</priority>
   </url>
@@ -74,5 +69,30 @@
     <loc>https://www.costamatheustech.com/politica-de-uso/</loc>
     <lastmod>2026-11-23</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.costamatheustech.com/solucoes/crm-e-vendas/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.costamatheustech.com/solucoes/automacoes-e-integracoes/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.costamatheustech.com/solucoes/sistemas-e-portais/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.costamatheustech.com/solucoes/sites-e-landing-pages/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.costamatheustech.com/cases/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

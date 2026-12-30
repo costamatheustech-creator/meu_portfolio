@@ -20,41 +20,29 @@
   <link rel="stylesheet" href="../assets/css/site.css"/>
   <link rel="stylesheet" href="../assets/css/blog-article.css"/>
 <link rel="stylesheet" href="../assets/css/light-theme.css"/>
+  <link rel="stylesheet" href="/assets/css/solucoes.css"/>
 </head>
 <body class="blog-article-page">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <div class="shell">
     <nav class="nav" id="nav" aria-label="Navegação principal">
-      <a class="brand" href="../index.html#top" aria-label="Matheus Costa, início">
-        <img class="brand-avatar" src="../assets/matheus.jpg" alt="" width="56" height="56"/>
-      </a>
-      <div class="nav-links">
-        <a href="../index.html#servicos">Serviços</a>
-        <a href="../index.html#projetos">Cases</a>
-        <a href="../index.html#feedbacks">Feedbacks</a>
-        <a href="../index.html#processo">Processo</a>
-        <a href="../index.html#sobre">Sobre</a>
-      </div>
-      <div class="nav-actions">
-        <a class="nav-blog-link" href="./">Blog</a>
-        <a class="btn nav-contact" href="/obrigado-whatsapp.html?text=Ol%C3%A1%2C%20Matheus%21%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">Contato</a>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
-        <span class="nav-toggle-line" aria-hidden="true"></span>
-        <span class="nav-toggle-line" aria-hidden="true"></span>
-      </button>
-    </nav>
-    <div class="drawer" id="drawer" role="navigation" aria-label="Navegação móvel" aria-hidden="true">
-      <div class="drawer-links">
-        <a href="../index.html#servicos">Serviços</a>
-        <a href="../index.html#projetos">Cases</a>
-        <a href="../index.html#feedbacks">Feedbacks</a>
-        <a href="../index.html#processo">Processo</a>
-        <a href="../index.html#sobre">Sobre</a>
-        <a href="./">Blog</a>
-      </div>
-      <a class="btn drawer-contact" href="/obrigado-whatsapp.html?text=Ol%C3%A1%2C%20Matheus%21%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">Contato</a>
+    <a class="brand" href="/" aria-label="Matheus Costa, início"><span class="brand-name">Matheus Costa</span></a>
+    <div class="nav-links">
+      <a href="/#servicos">Soluções</a>
+      <a href="/cases/">Cases</a>
+      <a href="/#processo">Como funciona</a>
+      <a href="/#sobre">Quem somos</a>
     </div>
+    <div class="nav-actions">
+      <a class="nav-blog-link" href="/blog/" aria-current="page">Blog</a>
+      <a class="btn nav-contact" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span class="nav-toggle-line" aria-hidden="true"></span><span class="nav-toggle-line" aria-hidden="true"></span></button>
+  </nav>
+  <div class="drawer" id="drawer" role="navigation" aria-label="Navegação móvel" aria-hidden="true">
+    <div class="drawer-links"><a href="/#servicos">Soluções</a><a href="/cases/">Cases</a><a href="/#processo">Como funciona</a><a href="/#sobre">Quem somos</a><a href="/blog/" aria-current="page">Blog</a></div>
+    <a class="btn drawer-contact" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+  </div>
 
     <main id="conteudo" class="article-main">
       <header class="article-header">
@@ -80,8 +68,37 @@
         </figure>
 
         <p>[Retome a leitura após a imagem e conecte-a ao argumento da matéria.]</p>
+
+        <!-- FORMATOS: use só o que o conteúdo pedir. Um tipo de conteúdo, um formato. -->
+        <h2>[Passo a passo: o que o leitor vai conseguir fazer]</h2>
+        <div class="passo"><h3><span class="numero"><span class="so-leitor">Passo </span>1<span class="so-leitor">: </span></span>[Ação do passo, começando por verbo]</h3>
+          <p>[Explique o passo em até três linhas.]</p>
+          <div class="nota"><p><strong>Erro comum:</strong> [Opcional.]</p><p><strong>Como conferir:</strong> [O que o leitor olha para saber se deu certo.]</p></div>
+        </div>
+        <div class="passo"><h3><span class="numero"><span class="so-leitor">Passo </span>2<span class="so-leitor">: </span></span>[Próxima ação]</h3>
+          <p>[Explique. Para itens numerados que não são uma sequência, troque "passo" por "sinal" na classe e no texto.]</p>
+        </div>
+
+        <h2>[Comparação entre duas opções]</h2>
+        <section class="lados">
+          <div><h3>[Opção 1]</h3><p>[O que é e para quem serve.]</p></div>
+          <div><h3>[Opção 2]</h3><p>[O que é e para quem serve.]</p></div>
+        </section>
+
+        <h2>[Enumeração: três itens ou mais viram lista]</h2>
+        <ul><li>[item;]</li><li>[item;]</li><li>[item.]</li></ul>
+        <blockquote><p>[Exemplo de texto pronto, que o leitor pode adaptar.]</p></blockquote>
+
         <h2>[Subtítulo da próxima seção]</h2>
         <p>[Adicione aqui os próximos parágrafos. Duplique o bloco de imagem sempre que uma nova figura fizer parte do conteúdo.]</p>
+
+        <div class="resumo"><h2>Resumo</h2>
+          <p>[A resposta do artigo em poucas linhas ou em lista.]</p>
+        </div>
+
+        <h2>Perguntas frequentes</h2>
+        <div class="duvida"><h3>[Pergunta]</h3><p>[Resposta direta.]</p></div>
+        <div class="duvida"><h3>[Pergunta]</h3><p>[Resposta direta.]</p></div>
       </article>
       <section class="article-recommendations" aria-labelledby="recommendations-title">
         <h2 id="recommendations-title">Assuntos relacionados</h2>
@@ -92,20 +109,10 @@
       </section>
     </main>
 
-    <footer>
-      <div class="foot-in">
-        <span>© 2026 Matheus Costa</span>
-        <div class="footer-contact">
-          <a class="footer-contact__primary" href="/obrigado-whatsapp.html?text=Ol%C3%A1%2C%20Matheus%21%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">11 917692288</a>
-          <a class="footer-contact__primary" href="mailto:costamatheustech@gmail.com">costamatheustech@gmail.com</a>
-          <nav class="footer-social" aria-label="Redes sociais">
-            <a href="https://www.behance.net/matheuscostadesigner" target="_blank" rel="noopener noreferrer">Behance</a>
-            <a href="https://br.linkedin.com/in/mathhcosta" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://www.instagram.com/costaodesigner/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          </nav>
-        </div>
-      </div>
-    </footer>
+    <footer><div class="foot-in"><span>© 2026 Matheus Costa</span><div class="footer-contact"><a class="footer-contact__primary" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">11 917692288</a><a class="footer-contact__primary" href="mailto:costamatheustech@gmail.com">costamatheustech@gmail.com</a><nav class="footer-social" aria-label="Redes sociais"><a href="https://www.behance.net/matheuscostadesigner" target="_blank" rel="noopener noreferrer">Behance</a><a href="https://br.linkedin.com/in/mathhcosta" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/costaodesigner/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
+          <nav class="footer-legal" aria-label="Informações legais">
+            <a href="/politica-de-uso/">Política de uso</a>
+          </nav></div></div></footer>
   </div>
 
 <script src="/assets/js/blog-related-readings.js" defer></script>

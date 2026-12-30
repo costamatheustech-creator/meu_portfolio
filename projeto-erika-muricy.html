@@ -6,11 +6,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://region1.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com; base-uri 'self'; form-action 'none'; object-src 'none'; frame-src 'none'"/>
 <meta name="referrer" content="strict-origin-when-cross-origin"/>
 <title>Case Erika Muricy: landing page para terapia de casal</title>
-<meta name="description" content="Case da landing page de Erika Muricy, psicóloga e terapeuta de casais: copy desenvolvida e validada, telas no Figma e implementação com Claude Code."/>
+<meta name="description" content="Landing page de Erika Muricy, psicóloga e terapeuta de casais: primeiro o texto, depois o visual e a página no ar."/>
 <meta name="theme-color" content="#F5F8F4"/>
 <meta name="color-scheme" content="light"/>
 <meta property="og:title" content="Case Erika Muricy: landing page para terapia de casal"/>
-<meta property="og:description" content="Case da landing page de Erika Muricy, psicóloga e terapeuta de casais: copy desenvolvida e validada, telas no Figma e implementação com Claude Code."/>
+<meta property="og:description" content="Landing page de Erika Muricy, psicóloga e terapeuta de casais: primeiro o texto, depois o visual e a página no ar."/>
 <meta property="og:type" content="article"/>
 <meta property="og:url" content="https://www.costamatheustech.com/projeto-erika-muricy.html"/>
 <meta name="twitter:card" content="summary_large_image"/>
@@ -18,160 +18,120 @@
 <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png"/>
 <link rel="icon" type="image/x-icon" href="/favicon.ico"/>
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
-<link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="assets/css/fonts.css"/>
-<link rel="stylesheet" href="assets/css/tokens.min.css"/>
-<link rel="stylesheet" href="assets/css/base.css"/>
-<link rel="stylesheet" href="assets/css/site.css"/>
+<link rel="preload" href="/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="stylesheet" href="/assets/css/fonts.css"/>
+<link rel="stylesheet" href="/assets/css/tokens.min.css"/>
+<link rel="stylesheet" href="/assets/css/base.css"/>
+<link rel="stylesheet" href="/assets/css/site.css"/>
 <link rel="canonical" href="https://www.costamatheustech.com/projeto-erika-muricy.html"/>
-<noscript>
-  <style>
-    /* Sem JS a classe .is-visible nunca e aplicada: revela tudo de uma vez */
-    .reveal{opacity:1;filter:none;transform:none;clip-path:none}
-    .word > i{transform:none}
-  </style>
-</noscript>
-<link rel="stylesheet" href="assets/css/light-theme.css"/>
+<noscript><style>.reveal{opacity:1;filter:none;transform:none;clip-path:none}.word>i{transform:none}</style></noscript>
+<link rel="stylesheet" href="/assets/css/light-theme.css"/>
+<link rel="stylesheet" href="/assets/css/solucoes.css"/>
 <meta name="twitter:title" content="Case Erika Muricy: landing page para terapia de casal"/>
-  <meta name="twitter:description" content="Case da landing page de Erika Muricy, psicóloga e terapeuta de casais: copy desenvolvida e validada, telas no Figma e implementação com Claude Code."/>
+  <meta name="twitter:description" content="Landing page de Erika Muricy, psicóloga e terapeuta de casais: primeiro o texto, depois o visual e a página no ar."/>
   <meta property="og:site_name" content="Matheus Costa"/>
   <meta name="twitter:image" content="https://www.costamatheustech.com/assets/projetos/erika-muricy.jpg"/>
-  <meta property="og:image:alt" content="Prévia da landing page de Erika Muricy, projeto de Matheus Costa."/>
-  <meta name="twitter:image:alt" content="Prévia da landing page de Erika Muricy, projeto de Matheus Costa."/>
-  </head>
-<body>
+  <meta property="og:image:alt" content="Prévia do projeto Erika Muricy."/>
+  <meta name="twitter:image:alt" content="Prévia do projeto Erika Muricy."/>
+</head>
+<body class="home-page solution-page case-page">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <g id="i-spark"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></g>
+    <g id="i-arrow" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></g>
     <g id="i-menu" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g>
     <g id="i-close" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></g>
   </defs>
 </svg>
 <div class="shell">
   <nav class="nav" id="nav" aria-label="Navegação principal">
-    <a class="brand" href="index.html" aria-label="Matheus Costa, início"><img class="brand-avatar" src="assets/matheus.jpg" alt="" width="56" height="56" srcset="assets/matheus-56.jpg 56w, assets/matheus-112.jpg 112w, assets/matheus-168.jpg 168w" sizes="56px" /></a>
+    <a class="brand" href="/" aria-label="Matheus Costa, início"><span class="brand-name">Matheus Costa</span></a>
     <div class="nav-links">
-      <a href="index.html#servicos">Serviços</a>
-      <a href="index.html#projetos">Cases</a>
-      <a href="index.html#feedbacks">Feedbacks</a>
-      <a href="index.html#processo">Processo</a>
-      <a href="index.html#sobre">Sobre</a>
+      <a href="/#servicos">Soluções</a>
+      <a href="/cases/">Cases</a>
+      <a href="/#processo">Como funciona</a>
+      <a href="/#sobre">Quem somos</a>
     </div>
     <div class="nav-actions">
-      <a class="nav-blog-link" href="blog/">Blog</a>
-      <a class="btn nav-contact" href="/obrigado-whatsapp.html?text=Ol%C3%A1%2C%20Matheus%21%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">Contato</a>
+      <a class="nav-blog-link" href="/blog/">Blog</a>
+      <a class="btn nav-contact" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
     </div>
-    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
-      <span class="nav-toggle-line" aria-hidden="true"></span><span class="nav-toggle-line" aria-hidden="true"></span>
-    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span class="nav-toggle-line" aria-hidden="true"></span><span class="nav-toggle-line" aria-hidden="true"></span></button>
   </nav>
   <div class="drawer" id="drawer" role="navigation" aria-label="Navegação móvel" aria-hidden="true">
-    <div class="drawer-links">
-      <a href="index.html#servicos">Serviços</a>
-      <a href="index.html#projetos">Cases</a>
-      <a href="index.html#feedbacks">Feedbacks</a>
-      <a href="index.html#processo">Processo</a>
-      <a href="index.html#sobre">Sobre</a>
-      <a href="blog/">Blog</a>
-    </div>
-    <a class="btn drawer-contact" href="/obrigado-whatsapp.html?text=Ol%C3%A1%2C%20Matheus%21%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">Contato</a>
+    <div class="drawer-links"><a href="/#servicos">Soluções</a><a href="/cases/">Cases</a><a href="/#processo">Como funciona</a><a href="/#sobre">Quem somos</a><a href="/blog/">Blog</a></div>
+    <a class="btn drawer-contact" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
   </div>
-  <main id="conteudo" style="width:100%;display:flex;flex-direction:column;align-items:center">
-    <section class="case-head" id="top">
-      <a class="back" href="index.html#projetos"><span class="ar">&#8592;</span> Voltar aos cases</a>
-      <h1 class="mask">Website Erika Muricy</h1>
-      <div class="case-facts reveal d3">
-        <span class="fact">Landing Page</span>
-        <span class="fact">Copy Estratégica</span>
-        <span class="fact">Figma</span>
-        <span class="fact">Claude Code</span>
+  <main id="conteudo" class="home-content">
+    <section class="hero" id="top">
+      <a class="back" href="/cases/"><span class="ar" aria-hidden="true">←</span> Todos os cases</a>
+      <div class="case-intro">
+        <h1>Mais de 30 anos de experiência pediam um site novo</h1>
+        <p class="tagline">Começamos pelo texto. Só depois passamos para o visual da landing page de terapia de casal.</p>
       </div>
+      <div class="case-cover"><img src="/assets/projetos/erika-muricy/05.webp" alt="Mockup da versão móvel da página, exibindo a chamada “Quem irá cuidar de você?” e a foto de Erika Muricy no celular." width="1400" height="855" fetchpriority="high" decoding="async"/></div>
+      <dl class="case-data">
+        <div><dt>Cliente</dt><dd>Erika Muricy</dd></div>
+        <div><dt>Entrega</dt><dd>Textos e landing page</dd></div>
+        <div><dt>Solução</dt><dd><a href="/solucoes/sites-e-landing-pages/">Sites e landing pages</a></dd></div>
+      </dl>
     </section>
-    <section class="case-body">
-      <div class="case-inner">
-        <div class="case-block reveal">
-          <h2 class="case-title">Sobre a empresa</h2>
-          <p>Erika Muricy é psicóloga e terapeuta de casais, com mais de 30 anos de experiência ajudando pessoas a reconstruírem seus relacionamentos e restabelecerem vínculos de amor, carinho e conexão.</p>
-          <p>O projeto teve como objetivo transformar sua presença digital em uma experiência mais clara, acolhedora e estratégica, capaz de comunicar sua autoridade e conduzir o visitante até a decisão de buscar ajuda.</p>
-        </div>
-        <div class="case-block reveal">
-          <h2 class="case-title">Desafio</h2>
-          <p>O principal desafio era partir de um site desatualizado e de uma comunicação que precisava ser completamente reorganizada.</p>
-          <p>Antes de pensar no visual, foi necessário estruturar uma nova linha de ação para a página. Desenvolvi e validei a copy utilizando meu agente de IA especializado em copywriting, refinando cada etapa junto à especialista antes de iniciar o design.</p>
-          <p>Com a estratégia definida, o projeto passou a ter uma direção clara: comunicar a experiência da Erika, gerar identificação com o problema do público e conduzir o visitante para a conversão.</p>
-        </div>
-        <div class="case-block reveal">
-          <h2 class="case-title">Workflow</h2>
-          <ol class="case-steps">
-            <li>Desenvolvimento e validação de toda a copy;</li>
-            <li>Geração das imagens e assets utilizando IA;</li>
-            <li>Construção da landing page no Figma, utilizando Auto Layout;</li>
-            <li>Implementação completa utilizando Claude Code, diretamente no domínio público.</li>
-          </ol>
-          <div class="outcome"><p>O resultado foi uma landing page mais clara, estratégica e preparada para transformar tráfego em oportunidades.</p></div>
+
+    <section class="split-section" aria-labelledby="partida">
+      <div class="split">
+        <div class="split-intro"><h2 id="partida">O ponto de partida</h2></div>
+        <div>
+          <div class="prose"><p>Erika Muricy é psicóloga e terapeuta de casais, com mais de 30 anos de experiência.</p><p>O site anterior estava desatualizado, e o texto precisava ser reorganizado por inteiro.</p><p>A nova página precisava mostrar essa experiência, falar do que o casal está vivendo e deixar claro como buscar ajuda.</p></div>
         </div>
       </div>
     </section>
-    <section class="case-gallery">
-      <figure class="shot reveal">
-        <img src="assets/projetos/erika-muricy/01.webp" alt="Tela inicial da landing page de Erika Muricy, com sua foto, chamada sobre reconstruir vínculos e botão para agendar sessão." width="1400" height="972" loading="eager" decoding="async"/>
-        <figcaption>01 / 06</figcaption>
-      </figure>
-      <figure class="shot reveal">
-        <img src="assets/projetos/erika-muricy/02.webp" alt="Visão geral da landing page de Erika Muricy, com apresentação profissional, textos sobre terapia de casal e situações atendidas." width="1400" height="1059" loading="lazy" decoding="async"/>
-        <figcaption>02 / 06</figcaption>
-      </figure>
-      <figure class="shot reveal">
-        <img src="assets/projetos/erika-muricy/03.webp" alt="Guia visual do projeto com tipografia Playfair Display e seis cores da marca identificadas por códigos hexadecimais." width="1400" height="882" loading="lazy" decoding="async"/>
-        <figcaption>03 / 06</figcaption>
-      </figure>
-      <figure class="shot reveal">
-        <img src="assets/projetos/erika-muricy/04.webp" alt="Seção da página lista situações atendidas na terapia de casal e apresenta Erika Muricy ao lado de sua biografia." width="1400" height="1724" loading="lazy" decoding="async"/>
-        <figcaption>04 / 06</figcaption>
-      </figure>
-      <figure class="shot reveal">
-        <img src="assets/projetos/erika-muricy/05.webp" alt="Mockup da versão móvel da página, exibindo a chamada “Quem irá cuidar de você?” e a foto de Erika Muricy no celular." width="1400" height="855" loading="lazy" decoding="async"/>
-        <figcaption>05 / 06</figcaption>
-      </figure>
-      <figure class="shot reveal">
-        <img src="assets/projetos/erika-muricy/06.webp" alt="Seção de perguntas frequentes sobre o acompanhamento, com a resposta sobre o que está incluído expandida." width="1400" height="1169" loading="lazy" decoding="async"/>
-        <figcaption>06 / 06</figcaption>
-      </figure>
+
+    <section class="case-done" aria-labelledby="feito">
+      <div class="section-heading"><h2 id="feito">O que fizemos</h2></div>
+      <ul class="done-list">
+        <li><h3>Texto antes do visual</h3><p>Escrevemos com apoio de inteligência artificial e ajustamos cada etapa com a Erika.</p></li>
+        <li><h3>Visual da página</h3><p>Com o texto definido, desenhamos as telas. As imagens também tiveram apoio de inteligência artificial.</p></li>
+        <li><h3>Página no ar</h3><p>Programamos a landing page e publicamos.</p></li>
+      </ul>
     </section>
-    <section class="case-foot">
-      <h2 class="mask">Gostou do que viu?</h2>
-      <div class="row reveal d2">
-        <a class="btn-ghost" href="index.html#projetos">Ver outros projetos</a>
-        <a class="btn" href="index.html#contato">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg>
-          Vamos conversar
+    <section class="case-screens" aria-labelledby="telas">
+      <div class="section-heading"><h2 id="telas">Como ficou</h2></div>
+      <div class="screen-row"><figure style="--r:1.440"><img src="/assets/projetos/erika-muricy/01.webp" alt="Tela inicial da landing page de Erika Muricy, com sua foto, chamada sobre reconstruir vínculos e botão para agendar sessão." width="1400" height="972" loading="lazy" decoding="async"/></figure></div>
+      <div class="screen-row"><figure style="--r:0.812"><img src="/assets/projetos/erika-muricy/04.webp" alt="Seção da página lista situações atendidas na terapia de casal e apresenta Erika Muricy ao lado de sua biografia." width="1400" height="1724" loading="lazy" decoding="async"/></figure><figure style="--r:1.322"><img src="/assets/projetos/erika-muricy/02.webp" alt="Visão geral da landing page de Erika Muricy, com apresentação profissional, textos sobre terapia de casal e situações atendidas." width="1400" height="1059" loading="lazy" decoding="async"/></figure></div>
+      <div class="screen-row"><figure style="--r:1.587"><img src="/assets/projetos/erika-muricy/03.webp" alt="Guia visual do projeto com tipografia Playfair Display e seis cores da marca identificadas por códigos hexadecimais." width="1400" height="882" loading="lazy" decoding="async"/></figure><figure style="--r:1.198"><img src="/assets/projetos/erika-muricy/06.webp" alt="Seção de perguntas frequentes sobre o acompanhamento, com a resposta sobre o que está incluído expandida." width="1400" height="1169" loading="lazy" decoding="async"/></figure></div>
+    </section>
+    <section class="cases-section" aria-labelledby="outros">
+      <div class="cases-heading"><h2 id="outros">Outros cases</h2></div>
+      <div class="cases-grid">
+        <a class="case-mini" href="/projeto-web-automacao.html">
+          <span class="case-thumb case-stage"><img class="case-bg" src="/assets/cases/web-automacao.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"/><img class="case-logo" src="/assets/cases/web-automacao-logo.webp" alt="" width="680" height="202" loading="lazy" decoding="async"/></span>
+          <span class="case-name">WEB Automação Industrial · Landing page, medição e integração</span>
+          <h3>O contato do anúncio chega direto ao CRM</h3>
+          <span class="case-more">Ver case <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="case-mini" href="/projeto-muricy-motors.html">
+          <span class="case-thumb"><img src="/assets/cases/muricy-motors.webp" alt="Primeira tela do site da Muricy Motors, com a fachada da loja e a frase “Exclusividade sobre quatro rodas”." width="1200" height="660" loading="lazy" decoding="async"/></span>
+          <span class="case-name">Muricy Motors · Site com área de estoque</span>
+          <h3>Um site pronto para um estoque que muda com frequência</h3>
+          <span class="case-more">Ver case <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
       </div>
     </section>
+    <section id="contato" class="contact-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">O seu site mostra a experiência que você tem?</h2>
+      <p class="contact-copy">Mande o link do seu site e conte o que ele não mostra.</p>
+      <div class="contact-actions"><a class="btn" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </section>
   </main>
-  <footer>
-    <div class="foot-in">
-      <span>&#169; 2026 Matheus Costa</span>
-      <span>Product Designer</span>
-      <div class="footer-contact">
-        <a class="footer-contact__primary" href="/obrigado-whatsapp.html?text=Ol%C3%A1%2C%20Matheus%21%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">11 917692288</a>
-        <a class="footer-contact__primary" href="mailto:costamatheustech@gmail.com">costamatheustech@gmail.com</a>
-        <nav class="footer-social" aria-label="Redes sociais">
-          <a href="https://www.behance.net/matheuscostadesigner" target="_blank" rel="noopener noreferrer">Behance</a>
-          <a href="https://br.linkedin.com/in/mathhcosta" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://www.instagram.com/costaodesigner/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        </nav>
+  <footer><div class="foot-in"><span>© 2026 Matheus Costa</span><div class="footer-contact"><a class="footer-contact__primary" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">11 917692288</a><a class="footer-contact__primary" href="mailto:costamatheustech@gmail.com">costamatheustech@gmail.com</a><nav class="footer-social" aria-label="Redes sociais"><a href="https://www.behance.net/matheuscostadesigner" target="_blank" rel="noopener noreferrer">Behance</a><a href="https://br.linkedin.com/in/mathhcosta" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/costaodesigner/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
           <nav class="footer-legal" aria-label="Informações legais">
             <a href="/politica-de-uso/">Política de uso</a>
-          </nav>
-      </div>
-    </div>
-  </footer>
+          </nav></div></div></footer>
 </div>
 <script src="/assets/js/analytics.js" defer></script>
-<script src="assets/js/vendor/lenis-1.0.42.min.js" defer></script>
-<script src="assets/js/smooth-scroll.js" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script src="/assets/js/vendor/lenis-1.0.42.min.js" defer></script>
+<script src="/assets/js/smooth-scroll.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
