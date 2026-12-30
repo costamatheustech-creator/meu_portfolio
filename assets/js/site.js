@@ -84,3 +84,14 @@
   showSlide(current);
   controls.hidden = false;
 })();
+
+/* ---- mede o clique nos links que abrem o WhatsApp direto ---- */
+(function () {
+  'use strict';
+
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest && event.target.closest('a[data-whatsapp]');
+    if (!link || typeof window.gtag !== 'function') return;
+    window.gtag('event', 'whatsapp_click', { method: 'whatsapp', transport_type: 'beacon' });
+  });
+})();

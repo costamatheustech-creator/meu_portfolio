@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/blog/quanto-custa-criar-site-profissional",
+      "destination": "/solucoes/sites-e-landing-pages/",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/quanto-custa-criar-site-profissional/",
+      "destination": "/solucoes/sites-e-landing-pages/",
+      "statusCode": 308
+    },
+    {
       "source": "/projeto-muricy-rents.html",
       "destination": "/",
       "statusCode": 307

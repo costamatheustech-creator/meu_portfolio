@@ -17,44 +17,44 @@
   <link rel="stylesheet" href="/assets/css/fonts.css" />
   <link rel="stylesheet" href="/assets/css/tokens.min.css" />
   <link rel="stylesheet" href="/assets/css/base.css" />
-  <link rel="stylesheet" href="/assets/css/404.css" />
+  <link rel="stylesheet" href="/assets/css/site.css"/>
+  <link rel="stylesheet" href="/assets/css/light-theme.css"/>
+  <link rel="stylesheet" href="/assets/css/solucoes.css"/>
 </head>
 <body class="not-found-page">
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <div class="not-found-shell">
-    <header class="not-found-header">
-      <a class="identity" href="/" aria-label="Matheus Costa — página inicial">
-        <img src="/assets/matheus.jpg" alt="" width="48" height="48" srcset="/assets/matheus-56.jpg 56w, /assets/matheus-112.jpg 112w, /assets/matheus-168.jpg 168w" sizes="48px" />
-        <span><strong>Matheus Costa</strong><small>Design + digital</small></span>
-      </a>
-      <a class="header-link" href="/blog/">Explorar o blog <span aria-hidden="true">↗</span></a>
-    </header>
-
-    <main id="conteudo" class="not-found-main" aria-labelledby="not-found-title">
-      <div class="error-mark" aria-label="Erro 404">
-        <span class="error-label">Erro</span>
-        <p class="error-number" aria-hidden="true">404</p>
-        <span class="error-caption">Endereço não encontrado</span>
-      </div>
-
-      <div class="error-copy">
-        <p class="eyebrow"><span aria-hidden="true"></span> Você saiu da rota</p>
-        <h1 id="not-found-title">Essa página se perdeu pelo caminho.</h1>
-        <p class="error-description">O endereço pode ter mudado ou não existir mais. Vamos encontrar outro caminho?</p>
-        <div class="error-actions">
-          <a class="button button-primary" href="/">Voltar ao início
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
-          </a>
-          <a class="button button-secondary" href="/blog/">Ver artigos do blog</a>
-        </div>
-      </div>
-    </main>
-
-    <footer class="not-found-footer">
-      <span>MATHEUS COSTA <i aria-hidden="true">/</i> SITES E EXPERIÊNCIAS DIGITAIS</span>
-      <a href="/" aria-label="Ir para a página inicial">costamatheustech.com <span aria-hidden="true">↗</span></a>
-      <a href="/politica-de-uso/">Política de uso</a>
-    </footer>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="shell">
+  <nav class="nav" id="nav" aria-label="Navegação principal">
+    <a class="brand" href="/" aria-label="Matheus Costa, início"><span class="brand-name">Matheus Costa</span></a>
+    <div class="nav-links">
+      <a href="/#servicos">Soluções</a>
+      <a href="/cases/">Cases</a>
+      <a href="/#processo">Como funciona</a>
+      <a href="/#sobre">Quem somos</a>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-blog-link" href="/blog/">Blog</a>
+      <a class="btn nav-contact" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer"><span class="nav-toggle-line" aria-hidden="true"></span><span class="nav-toggle-line" aria-hidden="true"></span></button>
+  </nav>
+  <div class="drawer" id="drawer" role="navigation" aria-label="Navegação móvel" aria-hidden="true">
+    <div class="drawer-links"><a href="/#servicos">Soluções</a><a href="/cases/">Cases</a><a href="/#processo">Como funciona</a><a href="/#sobre">Quem somos</a><a href="/blog/">Blog</a></div>
+    <a class="btn drawer-contact" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
   </div>
+  <main id="conteudo" class="lost" aria-labelledby="not-found-title">
+    <div class="lost-copy">
+      <h1 id="not-found-title">Essa página se perdeu pelo caminho.</h1>
+      <p>O endereço pode ter mudado ou não existir mais. Vamos encontrar outro caminho?</p>
+      <div class="lost-actions"><a class="btn" href="/">Voltar ao início</a><a class="text-link" href="/blog/">Ver artigos do blog</a></div>
+    </div>
+    <p class="lost-number"><span class="lost-code">404</span><span>Endereço não encontrado</span></p>
+  </main>
+  <footer><div class="foot-in"><span>© 2026 Matheus Costa</span><div class="footer-contact"><a class="footer-contact__primary" href="https://wa.me/5511917692288?text=Ol%C3%A1%21%20Quero%20contar%20o%20que%20est%C3%A1%20travando%20na%20minha%20empresa.%20Hoje%20funciona%20assim%3A%20" data-whatsapp target="_blank" rel="noopener noreferrer">11 917692288</a><a class="footer-contact__primary" href="mailto:costamatheustech@gmail.com">costamatheustech@gmail.com</a><nav class="footer-social" aria-label="Redes sociais"><a href="https://www.behance.net/matheuscostadesigner" target="_blank" rel="noopener noreferrer">Behance</a><a href="https://br.linkedin.com/in/mathhcosta" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/costaodesigner/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
+          <nav class="footer-legal" aria-label="Informações legais">
+            <a href="/politica-de-uso/">Política de uso</a>
+          </nav></div></div></footer>
+</div>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
