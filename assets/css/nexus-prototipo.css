@@ -539,6 +539,47 @@ input[type=search]:focus{outline:2px solid var(--tinta);outline-offset:-1px}
   .minha-resposta{margin-left:0}
 }
 
+/* área Blog: usa as peças de publicacoes.css, com capas deitadas */
+.blog :is(.grade,.item,.proximo,.barras,.ficha) :is(img,.sem-foto){width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;font-size:12px;text-align:center}
+.blog>.nota{margin-top:24px}
+.blog .grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+.blog .item{grid-template-columns:128px minmax(0,1fr) auto}
+.blog .proximo{grid-template-columns:144px minmax(0,1fr)}
+.blog .medidas button{align-content:start}
+.blog .dupla:not(:has(>:nth-child(2))){grid-template-columns:minmax(0,1fr)}
+.conectar{display:grid;gap:20px;justify-items:start;margin-top:24px;max-width:62ch}
+.barras{display:grid;gap:20px;margin:36px 0 28px}
+.barras a{display:grid;grid-template-columns:112px minmax(0,1fr);gap:20px;align-items:center;text-decoration:none}
+.barras a>span:last-child{display:grid;gap:8px;overflow-wrap:anywhere}
+.barras strong{font-size:15px;font-weight:500;line-height:1.4}
+.barras a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.barra-linha{display:flex;align-items:center;gap:12px}
+.barra-linha i{height:14px;width:calc(var(--v,0)*85%);background:var(--tinta);border-radius:0 4px 4px 0;transition:background .15s}
+.barras a:hover i{background:var(--acao)}
+.barra-linha b{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.buscas{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0 20px;font-variant-numeric:tabular-nums}
+.buscas :is(th,td){padding:12px 0 12px 16px;border-bottom:1px solid var(--linha);text-align:right;font-weight:400}
+.buscas th:first-child{text-align:left;padding-left:0;overflow-wrap:anywhere}
+.buscas thead th{font-size:14px;color:var(--apoio)}
+.blog>.cabeca .voltar-link{margin:0}
+.ficha{display:grid;gap:44px;grid-template-columns:minmax(0,1fr);margin-top:24px}
+.ficha header{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:32px;align-items:center}
+.ficha .h1{margin:6px 0 12px;overflow-wrap:anywhere}
+.elos{display:flex;flex-wrap:wrap;gap:4px 24px}
+.elos a{font-size:15px;text-underline-offset:4px;padding:8px 0}
+.ficha .numeros{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:20px}
+.ficha .vazio{margin-top:12px}
+@container (max-width:760px){
+  .blog .grade,.ficha .numeros{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .blog .item{grid-template-columns:88px minmax(0,1fr)}
+  .blog .proximo{grid-template-columns:104px minmax(0,1fr)}
+  .barras a{grid-template-columns:72px minmax(0,1fr);gap:14px}
+  .ficha header{grid-template-columns:minmax(0,1fr);gap:20px}
+  .buscas :is(th,td){font-size:14px;padding-left:8px}
+  .buscas thead th{font-size:12px}
+}
+.barra-linha i[data-v="0"]{display:none}
+
 /* só do protótipo: a tela inteira cabe na moldura e rola por dentro */
 .nx-raiz{height:100%;container-type:size}
 .nx{height:100cqh;min-height:0;grid-template-rows:minmax(0,1fr);text-align:left}
@@ -548,5 +589,7 @@ input[type=search]:focus{outline:2px solid var(--tinta);outline-offset:-1px}
 .conta{width:40px;height:40px;border-radius:50%;background:var(--claro);flex:none}
 .secoes button{border-width:0 0 3px}
 .rola{overscroll-behavior:auto}
+.barra-linha b{white-space:nowrap}
+.barra-linha i{flex:0 1 auto}
 @container (max-width:960px){.nx{grid-template-rows:auto minmax(0,1fr)}.barra{padding:14px 16px}.barra-fim{display:none}.barra nav button{padding:11px 8px}.publicacoes>.cabeca>.botao{margin-top:12px}}
-@container (max-width:400px){.periodo .abas{gap:0}.periodo .abas button{padding:8px}}
+@container (max-width:400px){.buscas th:first-child{overflow-wrap:normal}.buscas :is(th,td){font-size:13px;padding-left:6px}.buscas thead th{font-size:11px}.periodo .abas{gap:0}.periodo .abas button{padding:8px}}
