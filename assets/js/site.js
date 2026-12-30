@@ -90,7 +90,7 @@
   'use strict';
 
   document.addEventListener('click', function (event) {
-    var link = event.target.closest && event.target.closest('a[data-whatsapp]');
+    var link = event.target.closest && event.target.closest('a[data-whatsapp], a[href^="https://wa.me/5511917692288"]');
     if (!link || typeof window.gtag !== 'function') return;
     window.gtag('event', 'whatsapp_click', { method: 'whatsapp', transport_type: 'beacon' });
   });
